@@ -1,0 +1,38 @@
+ETAPE 3 :
+
+git log : Cette commande permet de visualiser l'historique des commits effectués, avec des indications sur l'auteur, l'id du commit, la date et le message associé.
+
+git show (+id d'un commit) : Permet d'afficher les détails d'un commit, en fournissant son id.
+
+git diff (id commit A) (id commit B) (chemin fichier) : permet de comparer l'état d'un fichier entre un commit A et B (ou l'ensemble des modifications de chaque fichiers impactés si l'on ne spécifie pas de chemin de fichier...)
+
+
+ETAPE 4 :
+
+git commit amend -m "message" : Permet de modifier le message du dernier commit LOCAL. 
+
+git log : Verification de l'historique pour voir si le message du commit a été correctement modifié.
+
+
+ETAPE 5 :
+
+git reset --hard <id commit> : Permet de revenir au commit spécifié dans la commande, en supprimant les commits suivants ainsi que les modifications apportées par ceux-ci, comme si le(s) commit(s) supprimées n'avaient jamais eu lieu.
+
+
+ETAPE 6 :
+
+git revert <id commit> : annule les modifications apportés par le commit ciblé en créant un nouveau commit, il se peut que cette étape demande une résolution de conflits si le commit à revert n'est pas le dernier en date...
+
+git revert --continue : poursuit l'opétation de revert une fois les potentiels conflits réglés dans le fichier problématique (ici histoire.txt)
+
+
+ETAPE 7 :
+
+git stash <chemin fichier (optionnel)> :  met de côté/sauvegarde les modifications effectuées, évite qu'elles soient prises en compte par git
+
+git stash list : affiche les sauvegardes "stash" effectuées.
+
+git stash apply stash@{id} : réapplique les modifications mises de cotés dans le "contexte" git
+
+
+

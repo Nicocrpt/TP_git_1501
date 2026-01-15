@@ -1,0 +1,8 @@
+Qu'as tu appris pendant ce TP :
+A manipuler "en condition" des commandes git en visualisant leur impact/utilité concrète, ce qui est plus sympa que la théorie.
+
+Quelle commande Git as-tu trouvé la plus utile et pourquoi ?
+Je trouve git revert pratique, elle permet de revenir en arrière ou d'annuler des modifications plus anciennes tout en conservant un historique clair et documenté.
+
+Quelle partie t’a posé le plus de difficulté ?
+La partie annulation/suppression de commit des étapes 5 & 6, je n'étais pas sur du résultat attendu sur ces deux étapes, et je n'étais pas sur également de comment gérer la résolution de conflit dans le fichier histoire.txt (et si la présence d'un conflit était normale d'ailleurs...) à l'étape 6.
